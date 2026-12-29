@@ -1,6 +1,6 @@
 # Ember Hollow
 
-A 3D snow survival game that runs in the browser. Chop trees, sell the wood, stock a woodpile, hunt for food and explore the outer land. Each night brings bears, a blizzard, rain or calm, and you never know for sure which.
+A 3D snow survival game that runs in the browser. Chop trees, sell the wood, stock a woodpile, hunt for food, mine gold and iron, feed your crew and defend far-off camps. Each night brings bears, a blizzard, rain or calm, and you never know for sure which.
 
 ## Play it locally
 
@@ -15,7 +15,9 @@ Open `index.html` in a browser. There is nothing to install or build. You need a
 | Buy in the workshop | Click, or 1 to 9 |
 | Light a campfire (6 wood) | F |
 | Pause | P or Esc |
-| Sound on or off | M |
+| Large map | Click the map |
+| Restart from day 1 | Menu button, bottom right |
+| Sound on or off | M, or the menu button |
 
 Stand still on a pad to pay for it.
 
