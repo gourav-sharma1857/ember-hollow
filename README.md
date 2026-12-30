@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="180" alt="Ember Hollow logo"></p>
+
 # Ember Hollow
 
 A 3D snow survival game that runs in the browser. Chop trees, sell the wood, stock a woodpile, hunt for food, mine gold and iron, feed your crew and defend far-off camps. Each night brings bears, a blizzard, rain or calm, and you never know for sure which.
