@@ -16,6 +16,8 @@ Open `index.html` in a browser. There is nothing to install or build. You need a
 | Chop, hunt and fight | Automatic when you are close |
 | Buy in the workshop | Click, or 1 to 9 |
 | Light a campfire (6 wood) | F |
+| Eat | E |
+| Sneak up on animals | Hold Shift, or drag gently |
 | Pause | P or Esc |
 | Large map | Click the map |
 | Restart from day 1 | Menu button, bottom right |
